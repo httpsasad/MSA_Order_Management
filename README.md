@@ -2,6 +2,16 @@
 
 A complete, role-separated Order Management System (OMS) built specifically for Pakistani E-Commerce brands.
 
+## Screenshots
+
+> Running locally with the bundled demo seed data (no live courier or Shopify APIs connected).
+
+![Admin executive dashboard](screenshots/01-admin-dashboard.png)
+![Caller portal order verification queue](screenshots/02-caller-portal.png)
+![All orders list](screenshots/03-all-orders.png)
+![COD reconciliation and settlement matching](screenshots/04-cod-reconciliation.png)
+![Reports and analytics](screenshots/05-reports-analytics.png)
+
 ---
 
 ## 🎯 The 2 Dedicated Portals
